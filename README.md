@@ -1,6 +1,6 @@
 # Vegan Steps
 
-Full Website at : vegansteps.com
+[Full Website](vegansteps.com)
 
 Vegan Steps is a full-stack vegan recipe discovery and publishing platform. Users can browse approved community recipes, save favourites, write and submit their own recipes, manage profile details, and receive personalised recipe recommendations. The app also includes concrete moderation workflows for submitted recipes and reports, image safety checks before upload, privacy controls, and email-based account verification.
 
