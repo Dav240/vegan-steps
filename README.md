@@ -2,6 +2,8 @@
 
 [Full Website](https://vegansteps.com/)
 
+Vegan Steps is an independent recipe platform designed and maintained by Dav240.
+
 Vegan Steps is a full-stack vegan recipe discovery and publishing platform. Users can browse approved community recipes, save favourites, write and submit their own recipes, manage profile details, and receive personalised recipe recommendations. The app also includes concrete moderation workflows for submitted recipes and reports, image safety checks before upload, privacy controls, and email-based account verification.
 
 This project is built as a portfolio-grade web application, with attention paid to real product concerns: authentication, database modelling, draft and review states, safe image handling, account recovery, soft deletion, legal/privacy preferences, and reusable UI architecture.
