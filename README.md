@@ -1,5 +1,7 @@
 # Vegan Steps
 
+<img width="1902" height="934" alt="image" src="https://github.com/user-attachments/assets/d74d1bcf-a76d-43ae-b81a-edd122fce06f" />
+
 [Full Website](https://vegansteps.com/)
 
 Vegan Steps is an independent recipe platform designed and maintained by Dav240.
